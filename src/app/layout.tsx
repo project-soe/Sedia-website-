@@ -6,6 +6,7 @@ import StoreBanner from "@/components/StoreBanner";
 import Footer from "@/components/Footer";
 import CartDrawer from "@/components/CartDrawer";
 import JsonLd from "@/components/JsonLd";
+import { IntroOpening } from "@/components/IntroOpening";
 import { CartProvider } from "@/hooks/useCart";
 import { MenuProvider } from "@/hooks/useMenu";
 import { siteConfig } from "@/config/site";
@@ -35,6 +36,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="id">
       <body className={`${playfair.variable} ${poppins.variable} antialiased`}>
+        <IntroOpening />
         <MenuProvider>
           <CartProvider>
             <Navbar />
